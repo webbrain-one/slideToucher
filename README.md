@@ -1,3 +1,5 @@
+
+
 # jQuery slideToucher plugin
 
 ## About
@@ -18,7 +20,8 @@ Touch screen jQuery slide/swipe plugin with vertical as well as horizontal swipe
 Currently it is relying on **.slide** and **.row** classes. But I will make it optional soon. Elements don't have to be as mine
 
 ```
-<section id="slides">
+<div id="wrapper">
+	<section id="slides">
 		<div class="row">
 			<article class="slide"></article>
 			<article class="slide"></article>
@@ -38,6 +41,7 @@ Currently it is relying on **.slide** and **.row** classes. But I will make it o
 			<article class="slide"></article>
 		</div>		
 	</section>
+</div>
 ```	
 
 ## Demo
